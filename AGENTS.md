@@ -1,7 +1,7 @@
 # chues-teaching — 我的班級工具總專案
 
 ## 對話開始時請先讀
-進度與最近更動都在 Obsidian：`secondbrain/chues-teaching/工作筆記.md`
+進度與最近更動都在 Obsidian：`G:\我的雲端硬碟\secondbrain\chues-teaching\工作筆記.md`
 
 ## 工作模式
 - **加新工具**：對 AI 說「我想做一個 XXX 工具」→ 會建 `tools/<工具名>/` 子資料夾、引導跟著影片做
@@ -9,9 +9,9 @@
 - **接續工作**：對 AI 說「讀工作筆記、告訴我上次做到哪」（或直接說「開工」）
 
 ## 工作桌 + 三個家
-- 📋 工作桌：`C:\Users\shawn\Documents\chues-teaching\`（本機；若要跨電腦請放雲端同步資料夾）
+- 📋 工作桌：`G:\我的雲端硬碟\chues-teaching\`（Google 雲端硬碟，會自動同步）
 - 🐙 GitHub repo：`shawn1666/chues-teaching`（公開，網頁的家）
-- 📘 Obsidian 駕駛艙：`secondbrain/chues-teaching/工作筆記.md`（想法的家）
+- 📘 Obsidian 駕駛艙：`G:\我的雲端硬碟\secondbrain\chues-teaching\工作筆記.md`（想法的家）
 - 🔥 Firebase 專案：（尚未建立）
 
 ## 工具清單
