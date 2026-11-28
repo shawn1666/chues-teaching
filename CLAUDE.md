@@ -12,7 +12,7 @@
 - 📋 工作桌：`G:\我的雲端硬碟\chues-teaching\`（Google 雲端硬碟，會自動同步）
 - 🐙 GitHub repo：`shawn1666/chues-teaching`（公開，網頁的家）
 - 📘 Obsidian 駕駛艙：`G:\我的雲端硬碟\secondbrain\chues-teaching\工作筆記.md`（想法的家）
-- 🔥 Firebase 專案：（尚未建立）
+- 🔥 Firebase 專案：`chues-teaching-tools`（Firestore，asia-east1）
 
 ## 工具清單
 （之後加新工具時會自動更新）
